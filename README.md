@@ -1,0 +1,2 @@
+# servidor-bj
+sem pagani
